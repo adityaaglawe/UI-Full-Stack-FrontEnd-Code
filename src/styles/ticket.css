@@ -1,0 +1,16 @@
+.ticket{
+    border: 2px double black;
+    background-color: purple;
+    padding: 20px;
+    box-shadow: 10px 10px 2px  black;
+    color: darkgoldenrod;
+}
+h1{
+    text-align: center;
+    color: brown;
+}
+dl{
+    display: grid;
+    grid-template-columns: 3fr 9fr;
+}
+

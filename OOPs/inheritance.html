@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inheritance</title>
+    <script>
+        class HDFC_Version1 
+        {
+            Personal = "Personal Banking Services";
+            print() {
+                document.write(`${this.Personal}<br>`);
+            }
+        }
+
+        class HDFC_Version2 extends HDFC_Version1
+        {
+            Loans = "Housing and Personal Loans";
+            print() {
+                let obj = new HDFC_Version1();
+                obj.print();
+                document.write(`${this.Loans}<br>`);
+            }
+        }
+
+        class HDFC_Version3 extends HDFC_Version2
+        {
+            NRI = "NRI Banking Services";
+            print() {
+                let obj = new HDFC_Version2();
+                obj.print();
+                document.write(`${this.NRI}<br>`);
+            }
+        }
+
+        function InstallClick() {
+            var Version = document.querySelector("select").value;
+            switch(Version) {
+                case "v1": 
+                document.write(`<h2> HDFC Version-1 Installed </h2>`);
+                let obj1 = new HDFC_Version1();
+                obj1.print();
+                break;
+
+                case "v2": 
+                document.write(`<h2> HDFC Version-2 Installed </h2>`);
+                let obj2 =new HDFC_Version2();
+                obj2.print();
+                break;
+
+                case "v3": 
+                document.write(`<h2> HDFC Version-3 Installed </h2>`);
+                let obj3 = new HDFC_Version3();
+                obj3.print();
+                break;
+                default: 
+                document.write(`Please Select a Version`);
+                break;
+            }
+        }
+    </script>
+</head>
+<body>
+    <div>
+        <select name="" id="">
+            <option value="">Select HDFC Version</option>
+            <option value="v1">Version-1 [2022]</option>
+            <option value="v2">Version-2 [2023]</option>
+            <option value="v3">Version-3 [Leatest]</option>
+        </select>
+        <button onclick="InstallClick()">Install</button>
+    </div>
+</body>
+</html>

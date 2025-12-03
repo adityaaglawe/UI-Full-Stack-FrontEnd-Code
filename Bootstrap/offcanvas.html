@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>offcanvas</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+</head>
+<body class="container-fluid">
+    <div class="btn-toolbar bg-dark p-2 justify-content-between">
+        <div>
+            <button class="btn btn-light fs-4 bi-justify" data-bs-target="#menu" data-bs-toggle="offcanvas"> </button>
+            <span class="fs-4 text-white ms-3">Azamon</span>
+        </div>
+        <div>
+            <button class="bi bi-gear-fill btn btn-light" data-bs-toggle="offcanvas" data-bs-target="#settings"></button>
+        </div>
+    </div>
+    <div class="offcanvas offcanvas-start" id="menu">
+        <div class="offcanvas-header bg-dark text-white">
+            <h2>Hello,sign in</h2>
+            <button class="btn btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div>
+            <ul>
+                <li ><b>Trending</b></li>
+                <li>Best seller</li>
+                <li>New realeses</li>
+                <li>Mover and Shekar</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="offcanvas offcanvas-bottom" id="settings">
+        <div class="offcanvas-header">
+            <button class="btn btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body d-flex justify-content-around">
+            <button class="bi fs-1  bi-brightness-high btn btn-lg"></button>
+            <button class="bi fs-1  bi-tv-fill btn btn-lg"></button>
+            <button class="bi fs-1  bi-bell-fill btn btn-lg"></button>
+        </div>
+    </div>
+</body>
+</html>

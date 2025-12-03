@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Occurrence And Behavioural Classe</title>
+    <style>
+        ol{
+            list-style: none;
+            display: flex;
+        }
+        li::before {
+            content: "> ";
+        }
+        li{
+            padding-left: 10px;
+            padding-right: 10px;
+            font-size: 20px;
+        }
+        li:first-child::before {
+            content: " ";
+        }
+        li:last-child {
+            color: goldenrod;
+        }
+        p::selection {
+            background-color: darkorchid;
+        }
+        input::placeholder {
+            color: forestgreen;
+        }
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        li:root {
+
+        }
+        *:lang("en-US") {
+            outline: 1px solid deeppink;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="Name Required" >
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Bootstap</li>
+        <li>Sass</li>
+        <li>React</li>
+        <li>Node</li>
+        <li>jQuary</li>
+        <li>Express</li>
+    </ol>
+    <p lang="en-US">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum nam fuga esse dolor pariatur dolores nostrum quam! Deleniti nostrum, dolore commodi earum porro tenetur ex ad nobis quaerat in deserunt. Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur inventore nostrum iure nihil! Numquam, officiis, dolore consectetur deserunt ea dolorum vel quia alias optio laborum quo ipsam, a asperiores molestias.
+    </p>
+</body>
+</html>

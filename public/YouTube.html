@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        header{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .bi.justify{
+            font-size: 30px;
+        }
+        .search-bar{
+            width: 400px;
+            border: 1px solid gray;
+            padding: 7px;
+            font-size: 17px;
+            display: inline-flex;
+            justify-content: space-between;
+            border-radius: 25px;
+        }
+        .bi-mic-fill{
+            background-color: gray;
+            padding: 5px;
+            margin-left: 20px;
+            border-radius: 50%;
+
+        }
+        .bi-person-circle{
+            border: 1px solid blue;
+            padding: 5px;
+            border-radius: 15px;
+            color: blue;
+
+        }
+        .bi-three-docts-vertical{
+            font-size: 20px;
+            margin-right: 20px
+        }
+        section{
+            display: grid;
+            grid-template-columns: 1fr 11fr;
+            margin-top: 20px;
+        }
+        .nav-item{
+            margin-left: -40px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .nav-tital{
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 12px;
+        }
+        .banner-images{
+            border-radius: 30px;
+        }
+        article{
+            display: grid;
+            grid-template-columns: 2fr 10fr;
+            margin-top: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .article-tital{
+            font-weight: bold;
+            font-size: 20px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .article-subtital{
+            color: gray;
+            margin-bottom: 10px;
+        }
+        .article-summary{
+            padding-bottom: 10px;
+            padding-top: 10px;
+            overflow: hidden;
+            width: 450px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .bi-bell-fill{
+            margin-top: 20px;
+            display: block;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            border-radius: 20px;
+            width: 100px;
+        }
+        main{
+            overflow: auto;
+            height: 500px;
+        }
+        .nav-tab{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: gray;
+            margin-top: 40px;
+            border-bottom: 1px solid lightgray;
+            padding: 10px;
+        }
+        .nav-tab span{
+            margin-right: 50px;
+        }
+        .nav-tab span:first-child{
+            color: black;
+        }
+        .channel-highlights{
+            display: grid;
+            grid-template-columns: 6fr 6fr;
+            grid-gap: 40px;
+            margin-top: 50px;
+            width: 85%;
+        }
+        .channel-highlights iframe{
+            width: 100%;
+            height: 250px;
+            border-radius: 20px;
+        }
+        .videos{
+            margin-top: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .video-row{
+            display: grid;
+            grid-template-columns:2.4fr 2.4fr 2.4fr 2.4fr ;
+            margin-top: 20px;
+        }
+        .video-row iframe{
+            width: 210px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <span class="bi bi-justify"></span>
+            <img src="./images/youTube.png" width="100">
+        </div>
+        <div>
+            <div class="search-bar">
+                <span >Search</span>
+            <span class="bi bi-search"></span>
+            </div>
+            <span class="bi bi-mic-fill"></span>
+        
+        </div>
+        <div>
+            <span class="bi bi-three-dots-vertical"></span>
+            <span class="bi bi-bell"></span>
+            <span class="bi bi-person-circle"></span>
+        </div>
+
+    </header>
+    <section>
+        <nav>
+            <div class="nav-item">
+                <span class="bi bi-house-door"></span>
+                <div class="nav-tital">Home</div>
+            </div>
+            <div class="nav-item">
+                <span class="bi bi-film"></span>
+                <div class="nav-tital">Videos</div>
+            </div>
+            <div class="nav-item">
+                <span class="bi bi-camera-video"></span>
+                <div class="nav-tital">Live</div>
+            </div>
+            <div class="nav-item">
+                <span class="bi bi-clock-history"></span>
+                <div class="nav-tital">History</div>
+            </div>
+
+        </nav>
+        <main>
+            <div>
+                <img class="banner-images" src="./images/prime.jpg" width="100%" alt="">
+            </div>
+            <article>
+                <div>
+                    <img src="./images/prime-video.png" width="-100%" alt="">
+                </div>
+                <div>
+                    <div class="article-tital">Prime Video India</div>
+                    <div class="article-subtital">@PrimeVideoIN • 24.2M subscribers • 10K videos</div>
+                    <div class="article-summary">Prime Video is a premium streaming service that offers Prime members a collection of award-winning Amazon Original series, thousands of movies and TV shows—all with the ease of finding what they love to watch in one place.</div>
+                    <div><a href="https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root" >primevideo.comand 3 more links</a></div>
+                    <div>
+                        <span class="bi bi-bell-fill">Subscribe</span>
+                    </div>
+                </div>
+            </article>
+            <div class="nav-tab">
+                <span>Home</span>
+                <span>Video</span>
+                <span>Short</span>
+                <span>Live</span>
+                <span>Playlist</span>
+                <span>Community</span>
+                <span class="bi bi-search"></span>
+            </div>
+            <div class="channel-highlights">
+                <div>
+                    <iframe src="https:///www.youtube.com/embed/WHO12Mp20UA" ></iframe>
+                </div>
+                <div>
+                    <b>Kalki 2898 AD - Watch Now | Prabhas, Amitabh Bachchan, Kamal Haasan, Deepika | Prime Video India</b>
+                    <br>
+                    <div><small><font color="gray"></font>148K views  9 days ago </font></small></div>
+                    <br>
+                    <div>Watch Now, Kalki starring Prabhas, Amitabh Bachchan, Kamal Haasan, Deepika Padukone, Disha Patani. This movie is directed by Nag Ashwin. </div>
+                </div>
+            </div>
+            <div class="videos">
+                <div class="video-toolbar"></div>
+                <span><big><b>Mirzapur Season 3 - Watch Now | Pankaj Tripathi, Ali Fazal, Shweta Tripathi, Rasika Dugal
+                </b></big></span><span class="bi bi-play-fill"></span>
+                Play all
+            </div>
+            <div class="video-row">
+                <div>
+                    <iframe src="https:///www.youtube.com/embed/8hx69lPQmN4" frameborder="0"></iframe>
+                    <p>Mirzapur Season 3 - Watch Now | Pankaj Tripathi, Ali Fazal, Shweta Tripathi, Rasika Dugal</p>
+                </div>
+                <div>
+                    <iframe src="https:///www.youtube.com/embed/8CWL8dxK9DI" frameborder="0"></iframe>
+                    <p>Guddu Bhaiya Met Munna ft. Ali Fazal | Mirzapur | Prime Video India</p>
+                </div>
+                <div>
+                    <iframe src="https:///www.youtube.com/embed/TSNhMbl0E5U" frameborder="0"></iframe>
+                    <p>Bhaukaal Ya Bauchaar ft. Ali Fazal, Shweta Tripathi Sharma, Anjum Sharma, Harshita Gaur</p>
+                </div>
+                <div>
+                    <iframe src="https:///www.youtube.com/embed/SLwHMObDBiY" frameborder="0"></iframe>
+                    <p>Kaleen Bhaiya Amar Hain! | Mirzapur Season 3 | #primevideoindia</p>
+
+                </div>
+                <div>
+                    <iframe src="https:///www.youtube.com/embed/P47B6tDUOKs" frameborder="0"></iframe>
+                    <p>Shayari Of The Year | Mirzapur | #primevideoindia</p>
+
+                </div>
+            </div>
+            
+        </main>
+    </section>
+    
+</body>
+</html>

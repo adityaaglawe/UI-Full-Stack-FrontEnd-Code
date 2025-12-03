@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        header {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            margin-right: 20px;
+        }
+        .brand-title {
+            font-size: 22px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        button {
+            font-size: 22px;
+        }
+        nav span {
+            font-size: 22px;
+            margin: 0px 20px 0px 20px;
+        }
+        
+        @media screen and (orientation:landscape) {
+            header {
+                display: flex;
+                justify-content: space-between;
+            }
+            .navbar-toggler {
+                display: none;
+            }
+        }
+        @media screen and (orientation:portrait) {
+            nav {
+                display: none;
+                background-image: url("../public/images/artist3.jpeg");
+            }
+            .navbar-toggler {
+                display: block;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="display: flex;">
+            <button class="navbar-toggler bi bi-justify"></button>
+            <div class=" brand-title">Shopper...</div>
+        </div>
+        <nav>
+            <span>Home</span>
+            <span>Shop</span>
+            <span>Docs</span>
+            <span>Blog</span>
+            <span>Pages</span>
+        </nav>
+    </header>
+</body>
+</html>

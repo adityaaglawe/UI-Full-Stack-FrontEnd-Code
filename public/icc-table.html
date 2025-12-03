@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's batting rankings</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        .card{
+            border-radius: 20px;
+        }
+        .flag{
+            width: 30%;
+            box-shadow: 1px 1px 1px gray;
+        }
+        .player{
+            width: 70%;
+            height: 70%;
+        }
+        .bi-circle-fill{
+            font-size: 8px;
+        }
+        table{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .t-head{
+            text-transform: uppercase;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .row-1{
+            display: grid;
+            grid-template-columns: 3fr 3fr;
+        }
+        .p-name{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+        thead{
+            color: gray;
+        }
+        caption{
+            color: rgb(15, 15, 119);
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-variant-caps: all-petite-caps;
+        }
+        .clo-1{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: baseline;
+        }
+        tbody tr:first-child{
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .bi-chevron-up{
+            color: green;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        td{
+            background-size: 200px 200px;
+            background-repeat: no-repeat;
+        }
+        thead tr{
+            border: 2px solid green;
+        }
+        tr:nth-child(odd){
+            background-color: lightgray;
+        }
+       
+    </style>
+</head>
+<body>
+    <table width="100%" border="1" frame="void">
+        <caption>Men's batting rankings</caption>
+        <tr height="400">
+            <td class="card" width="400" valign="top">
+                <table width="100%"  rules="rows">
+                    <thead>
+                        <tr><br>
+                            <td colspan="4" class="t-head" align="center">test - batting Rankings</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01 <span class="bi bi-circle-fill"></span></td>
+                        <td>
+                            <img src="./images/england.png" alt="" class="flag">
+                        </td>
+                        <td>
+                            <div class="row-1">
+                                <div class="col-1">
+                                    <div>Joe</div>
+                                    <div>ROOT</div>
+                                </div>
+                                <div >
+                                    <img src="./images/root.png" class="player">
+                                </div>
+                            </div>
+                        </td>
+                        <td>881</td>
+                        </tr>
+                        <tr>
+                            <td>02 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/aus.png" alt="" class="flag">
+                            </td>
+                            <td>
+                                <small>Kane</small>
+                                <span class="p-name">Williamson</span>
+                            </td>
+                            <td>
+                                859
+                            </td>
+
+                        </tr>
+                        <tr>
+                            <td>03 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/aus.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Daryl</small>
+                                <span class="p-name">Mitchell</span>
+                            </td>
+                            <td>768</td>
+                        </tr>
+                        <tr>
+                            <td>04 <span class="bi bi-chevron-up">3</span></td>
+                            <td>
+                                <img src="./images/england.png" class="flag">
+                            </td>
+                            <td>
+                                <small>Harry</small>
+                                <span class="p-name">Brook</span>
+                            </td>
+                            <td>758</td>
+                        </tr>
+                        <tr>
+                            <td>05 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/aus.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Steven</small>
+                                <span class="p-name">Smith</span>
+                            </td>
+                            <td>757</td>
+                        </tr>
+
+                    </tbody>
+                    <tfoot>
+                        <tr valign="bottom" height="60">
+                            <td colspan="4" align="center">Full Rankings <span class="bi bi-chevron-bar-right"></span></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </td>
+            <td class="card" width="400" valign="top">
+                <table width="100%"  rules="rows">
+                    <thead>
+                        <tr>
+                            <br>
+                            <td colspan="4" class="t-head" align="center">odi - batting Rankings</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01<span class="bi bi-circle-fill"></span></td>
+                        <td>
+                            <img src="./images/pak.png" class="flag">
+                        </td>
+                        <td>
+                            <div class="row-1">
+                                <div class="col-1">
+                                    <div>Babar</div>
+                                    <div>AZAM</div>
+                                </div>
+                                <div>
+                                    <img src="./images/babar.png"class="player">
+                                </div>
+                            </div>
+                        </td>
+                        <td>824</td>
+                        </tr>
+                        <tr>
+                            <td>02 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/india.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Rohit</small>
+                                <span class="p-name"> Sharma</span>
+                            </td>
+                            <td>765</td>
+                        </tr>
+                        <tr>
+                            <td>03 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/india.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Shubman </small>
+                                <span class="p-name">Gill</span>
+                            </td>
+                            <td>763</td>
+                        </tr>
+                        <tr>
+                            <td>04 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/india.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Virat</small>
+                                <span class="p-name"> Kohli</span>
+                            </td>
+                            <td>746</td>
+                        </tr>
+                        <tr>
+                            <td>04 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/india.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Virat</small>
+                                <span class="p-name"> Kohli</span>
+                            </td>
+                            <td>746</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr valign="bottom" height="60">
+                            <td colspan="4" align="center">Full Rankings <span class="bi bi-chevron-bar-right"></span></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </td>
+            <td class="card" width="400" valign="top">
+                <table width="100%"  rules="rows">
+                    <thead>
+                        <tr>
+                            <td colspan="4" class="t-head" align="center">t20 - batting Rankings</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01<span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/aus.png" class="flag">
+                            </td>
+                            <td>
+                                <div class="row-1">
+                                    <div class="col-1">
+                                        <div>Travis</div>
+                                        <div>Head</div>
+                                    </div>
+                                    <div>
+                                        <img src="./images/head.png" class="player">
+                                    </div>
+                                </div>
+                            </td>
+                            <td>844</td>
+                        </tr>
+                        <tr>
+                            <td>02 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/india.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Suryakumar </small>
+                                <span class="p-name"> Yadav</span>
+                            </td>
+                            <td>805</td>
+                        </tr>
+                        <tr>
+                            <td>03 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/england.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Phil </small>
+                                <span class="p-name">Salt</span>
+                            </td>
+                            <td>797</td>
+                        </tr>
+                        <tr>
+                            <td>04 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/india.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Yashasvi </small>
+                                <span class="p-name">Jaiswal</span>
+                            </td>
+                            <td>757</td>
+                        </tr>\<tr>
+                            <td>05 <span class="bi bi-circle-fill"></span></td>
+                            <td>
+                                <img src="./images/pak.png" class="flag" alt="">
+                            </td>
+                            <td>
+                                <small>Babar </small>
+                                <span class="p-name">Azam</span>
+                            </td>
+                            <td>755</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr valign="bottom" height="60">
+                            <td colspan="4" align="center">Full Rankings <span class="bi bi-chevron-bar-right"> </span></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>

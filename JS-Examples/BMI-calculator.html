@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design BMI calculator</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script>
+        function Bodyload() {
+            var you=document.getElementById("you");
+            var bmi=prompt("Enter BMI");
+            you.style.marginLeft=parseInt(bmi)*10+"px";
+        }
+    </script>
+</head>
+<body onload="Bodyload()">
+    <div class="progress">
+        <div class="progress-bar bg-info" style="width: 25%;">Underweight</div>
+        <div class="progress-bar bg-success ms-1" style="width: 25%;">Normal</div>
+        <div class="progress-bar bg-warning ms-1 " style="width: 25%;">Overweight</div>
+        <div class="progress-bar bg-danger ms-1" style="width: 25%;">Obesity</div>
+    </div>
+    <div class="bi bi-triangle-fill" id="you">You</div>
+</body>
+</html>

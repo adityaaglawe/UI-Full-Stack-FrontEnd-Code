@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <title>Document</title>
+    <style>
+        .cs{
+            display: flex;
+            justify-content: center;
+            justify-items: center;
+            height: 300px;
+            width: 500px;
+            padding: 100px;
+
+
+        }
+        main{
+            display: grid;
+            grid-template-areas: "head head head" "side content content" "foot foot foot";
+            grid-template-rows: 30px auto 30px;
+        }
+        header{
+            grid-area: head;
+            display: flex;
+            padding: auto;
+        }
+        article{
+            grid-area: content;
+        }
+        aside{
+            grid-area: side;
+        }
+        footer{
+            grid-area: foot;
+        }
+    </style>
+</head>
+<body>
+    <div class="cs">
+        <a href="" style="color: blue; padding: 30px;"><i class="bi bi-facebook bi-brands"></i></a>
+        <a href="" style="color: red; padding: 30px;"><i class="bi bi-instagram bi-brands"></i></a>
+        <a href="" style="color: yellow; padding: 30px;"><i class="bi bi-snapchat bi-brands"></i></a>
+        <a href="" style="color: paleturquoise; padding: 30px;"><i class="bi bi-tiktok bi-brands"></i></a>
+        <a href="#" style="color: green; padding: 30px;"><i class="bi bi-whatsapp bi-brands"></i></a>
+    </div>
+
+    <main>
+        <header> <h2>aditya</h2>
+        <h2>Kishir</h2>
+        <h2>Justice</h2>
+        <h2>Arit</h2></header>
+        <article> kishro</article>
+        <aside> knklsdf</aside>
+        <footer> mklsndlkn</footer>
+    </main>
+</body>
+</html>

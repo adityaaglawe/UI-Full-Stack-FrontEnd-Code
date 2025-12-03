@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+</head>
+<body class="d-flex justify-content-center container-fluid">
+    <form action="" class="border border-2 p-5 mt-4 w-25 rounded border-dark ">
+        <div class="h4 bi bi-person">Register New User</div>
+        <div>
+            <label for="UserName" class="form-label" >User Name</label>
+            <div>
+                <input type="text" name="UserName" class="form-control">
+            </div>
+        </div>
+        <div class="my-3">
+            <label for="password" class="form-label">Password</label>
+            <div>
+                <input type="password" name="password" class="form-control" >
+            </div>
+        </div>
+        <div class="my-3">
+            <label for="range" class="form-label">Price</label>
+            <div>
+                <input type="range" name="range" class="form-range">
+            </div>
+        </div>
+        <div class="my-3">
+            <label for="" class="form-label">Your City</label>
+            <div>
+                <select name="city" id="" class="form-select">
+                    <option value="">Select City</option>
+                    <option value="">Pune</option>
+                    <option value="">Wardha</option>
+                    <option value="">Hyd</option>
+                    <option value="">Nagpur</option>
+                </select>
+            </div>
+        </div>
+        <div class="my-3">
+            <label for="" class="form-label">Subscrip</label>
+            <div class="form-switch">
+                <input type="checkbox" class="form-check-input" checked><label for="" class="form-check-label">Yes</label>
+            </div>
+        </div>
+       <div>
+        <button class="btn btn-primary w-100">Register</button>
+       </div>
+    </form>
+</body>
+</html>

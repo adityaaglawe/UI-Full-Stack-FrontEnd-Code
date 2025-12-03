@@ -1,0 +1,12 @@
+<script>
+    var tital=prompt("Enter Tital");
+    var type=prompt("Enter Element Type","Text|password|color|file");
+    var btnText=prompt("Enter Button Text");
+    var component=`
+    <h2>${tital}</h2>
+    <div>
+      <input type="${type}"> <button>${btnText}</button>
+    </div>
+    `;
+    document.write(component);
+</script>

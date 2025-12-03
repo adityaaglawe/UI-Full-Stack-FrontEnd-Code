@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:read-only {
+         cursor: not-allowed;
+       }
+       input:disabled {
+        background-color:gray;
+            color:white;
+       }
+
+    </style>
+</head>
+<body>
+    <form method="get" align="center">
+        <h3>Search Tutorial</h3>
+         <div>
+            <input type="text" name="Tutorial" size="40" list="terms">
+            <datalist id="terms">
+                <option>HTML Tutorial</option>
+                <option>HTML Examples</option>
+                <option>JavaScript Tutorial</option>
+                <option>JavaScript Projects</option>
+                <option>HTML Projects</option>
+                <option>CSS Examples</option>
+                <option>CSS Projects</option>
+                <option>CSS Tutorial</option>
+            </datalist>
+         </div>
+         <br>
+        <button>Search</button><br><br>
+        <input type="text" name="OTP" size="6"><button>login</button>
+        <br><br>
+        <input type="text" placeholder="Search Amazon.in" name="Search"> <button>search</button><br><br>
+        <input type="text" name="OTP" autofocus><button>login</button><br><br>
+        <h3>Logical State</h3>
+        <div>
+            <input type="text" name="search"  list="item">
+        <datalist id="item">
+        <option> Term-1 </option>
+        <option> Term-2 </option>
+        <option >Term-2 </option>
+        <option> Term-1 </option>
+        <option> Term-2 </option>
+        <option >Term-2 </option>
+        <option> Term-1 </option>
+        <option> Term-2 </option>
+        <option >Term-2 </option>
+        <option> Term-1 </option>
+        <option> Term-2 </option>
+        <option >Term-2 </option>
+        </datalist>
+        </div>
+        <button>Search</button>
+        <br>
+        <br>
+        <h2>search engine</h2>
+        register: <input type="text" pattern="\+\(1\)\(\d{3}\)\s\d{3}-\d{4}" ><button>register</button>
+    </form>
+   
+</body>
+</html>

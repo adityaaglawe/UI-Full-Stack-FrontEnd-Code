@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt </title>
+    <script>
+        function AddClick() {
+            result=prompt("Enter Folder Name");
+            if (result==null) {
+                alert("Action Canceled");
+            } else if(result=="") {
+                alert("Folder Name Can not be empty")
+            } else {
+                document.getElementById("lblFolder").innerHTML+="Folder Created:"+result+ "<br>";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Google Drive</h2>
+    <div>
+        <button onclick="AddClick()">+ Add Folder</button>
+    </div>
+    <br><br>
+    <div id="lblFolder">
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Skew</title>
+    <style>
+        img {
+            transform: skewY(0deg);
+            transition: 2s;
+        }
+        img:hover {
+            transform: skewY(30deg);
+            transition: 5s;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <img src="../public/images/pic-3.jpg" width="300px" height="300px" alt="">
+</body>
+</html>

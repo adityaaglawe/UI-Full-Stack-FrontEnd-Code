@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+    <style>
+        header{
+            background-color: black;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+        }
+        .tital{
+            font-weight: bold;
+        }
+        header span{
+            margin-right: 20px;
+        }
+        section{
+            display: grid;
+            grid-template-columns: 3fr 10fr;
+        }
+        main{
+            height: 500px;
+            overflow: auto;
+        }
+        ul{
+            margin-left: -20px;
+            list-style: none;
+        }
+        li{
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 20px;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            text-align: left;
+            border-radius: 10px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+        }
+        pre{
+            background-color: gray;
+            padding: 10px;
+        }
+        a img{
+            border-radius: 50px;
+        }
+        li:hover{
+            background-color: red;
+        }
+        
+       
+    </style>
+</head>
+<body>
+    <header>
+        <div class="tital">Fashion</div>
+        <div>
+            <span><a href="#women"><img src="./images/women fashion.jpeg" width="100" height="100" ></a></span>
+            <span><a href="#men"><img src="./images/Man fashion.jpeg" width="100" height="100" ></a></span>
+            <span><a href="#kid"><img src="./images/kid fashion.jpeg" width="100" height="100" ></a></span>
+        </div>
+        <div>
+            <span class="bi"></span>
+            <span class=""></span>
+            <span class=""></span>
+        </div>
+
+    </header>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#women">Women Fashion</a></li>
+                <li><a href="#men">Man Fashion</a></li>
+                <li><a href="#kid">Kid Fashion</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h3 id="#home"> Home</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing <span><b><a href="#offers">View offers</a></b></span> Nam tenetur, officia iure ea excepturi est earum doloribus inventore deserunt repellat facere rem placeat quisquam incidunt distinctio fugiat! Amet, reprehenderit exercitationem.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam aspernatur iste optio distinctio facere quae earum porro adipisci quidem aliquam, blanditiis, labore animi, eaque repellat. Necessitatibus blanditiis similique reiciendis molestias unde voluptates, dolorem esse nulla sint fugit perspiciatis impedit repellat iusto aliquam. Cumque, fuga. Minima optio cum quos alias repudiandae aperiam dicta, labore ea beatae doloribus id provident suscipit illo! Deleniti perferendis natus sit. Doloremque aperiam nulla assumenda praesentium placeat eveniet itaque exercitationem numquam necessitatibus. Quasi incidunt dolore hic?</p>
+            <h3 id="#women">Women Fashion</h3>
+            <img src="./images/women fashion.jpeg" width="200" height="200" alt="">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam consectetur adipisci beatae libero praesentium ratione, ea sint omnis doloremque, commodi iusto at voluptas neque illo enim repudiandae incidunt dolore fuga!</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quo dolorum distinctio quas dolor facere. Illo commodi animi eos optio assumenda dicta? Corrupti, error delectus! Laudantium voluptate nulla enim! Omnis, aspernatur unde? Et quis ad non nulla error natus voluptas, consequatur doloremque incidunt neque animi dolorem commodi accusantium obcaecati harum assumenda tenetur sed aperiam? Soluta laboriosam ad iure praesentium qui consectetur quas id, temporibus possimus.</p>
+            <h3 id="#men">Men Fashion</h3>
+            <img src="./images/Man fashion.jpeg" width="200" height="200" alt="">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate, ipsa perferendis! Minus aliquid tenetur saepe ratione culpa labore, iste eveniet modi nisi repellat fuga. Reprehenderit vitae aliquid quae recusandae nulla velit eos tenetur doloribus iusto harum, quidem at voluptatibus totam corrupti impedit dolor aperiam sapiente voluptatum dicta eum omnis excepturi eveniet vel. Reprehenderit illum nobis asperiores nihil sequi cum, rem eveniet, nisi odit illo at?</p>
+            <div id="offers">
+                <pre>
+                    30% off men cloth
+                    50% off kid cloth
+                    20% off women cloth
+                </pre>
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam nostrum velit hic deserunt, quibusdam necessitatibus facilis nisi odit ipsum itaque ipsa, autem quia non! Alias fuga ducimus quia consequuntur omnis.</p>
+            <h3 id="#kid">Kid Fashion</h3>
+            <img src="./images/kid fashion.jpeg" width="200" height="200" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam odio esse ea? Nihil omnis, voluptates itaque quam iusto odio! Debitis beatae architecto tempora aspernatur, exercitationem id ipsam labore accusantium nam voluptatem at corrupti veniam fuga laboriosam distinctio ad enim soluta accusamus doloremque voluptate eum tempore! Distinctio tempore accusamus fugit? Expedita numquam omnis eum? Corrupti asperiores ducimus perspiciatis maxime quasi neque, consectetur distinctio corporis culpa, assumenda, animi ex incidunt quisquam placeat. Eos, fuga?</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi ad maxime, excepturi sint architecto non aperiam dolore ipsam, perspiciatis minima veritatis asperiores mollitia, illum aliquid expedita modi rerum accusamus necessitatibus!</p>
+        </main>
+    </section>
+</body>
+</html>

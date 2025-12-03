@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function submit(e) {
+            e.preventDefault();
+            alert("Form Submits Data to Server");
+        }
+
+        function CityChange() {
+            var form=document.querySelector("form");
+            form.submit();
+        }
+    </script>
+</head>
+<body>
+    <form onsubmit="submit(event)" onreset="alert('form will be reset')">
+        <input type="text" name="UserName">
+       <select name="city" onchange="CityChange()">
+        <option >Select city</option>
+        <option >Delhi</option>
+        <option >Hyd</option>
+        <option >Mumbai</option>
+       </select>
+        <button type="submit">Submit</button>
+        <button type="reset">Cancle</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm</title>
+    <script>
+        function DeleteClick() {
+            flag = confirm((15+27)+"Record will be Deleted Sucessfully\nAre you sure");
+            if(flag==true) {
+                alert("Deleted Sucessfully..");
+            } else {
+                alert("Cancled.")
+            }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="DeleteClick()">Delete</button>
+</body>
+</html>

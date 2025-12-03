@@ -1,0 +1,12 @@
+<script>
+    if(location.protocol==="http:") {
+        document.write( `
+        Your IP : ${location.host}<br>
+        Port : {${location.port}<br>
+        URL : ${location.href}<br>
+        Query : ${location.search}
+        `);
+    } else {
+        document.write(`Location Details Can be viewed only on server`);
+    }
+</script>

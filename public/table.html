@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<style>
+    .bi-circle-fill{
+        font-size: 6px;
+    }
+    .flag{
+        width: 16%;
+        box-shadow: 1px 1px 1px gray;
+    }
+    .flag+span{
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    .player{
+        width: 100px;
+        height: 100px;
+    }
+    .row-1{
+        display: grid;
+        grid-template-columns: 6fr 6fr;
+    }
+    .p-name{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    table{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    thead{
+        color: gray;
+    }
+    caption{
+        color: gray;
+        font-size: 30px;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+    .col-1{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: baseline;
+    }
+    tbody tr:first-child{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    .bi-chevron-up{
+        color: green;
+        font-size: 13px;
+        font-weight: bold;
+    }
+    .bi-chevron-compact-down{
+        font-size: 13px;
+        font-weight: bold;
+        color: red;
+    }
+    td{
+        background-size: 200px 200px;
+        background-repeat: no-repeat;
+        
+        
+    }
+    thead tr{
+        border: 2px solid  green;
+    }
+    tr:nth-child(odd){
+        background-color: lightgray;
+    }
+    caption{
+        text-align: center;
+    }
+   
+</style>
+<body>
+    
+    <table rules="rows" frame="box" cellspacing="all" cellpaddind="all" width="100%">
+        <caption>Men's t20i Batting rankings</caption>
+        <colgroup span="4"></colgroup>
+        <thead>
+            <tr>
+                <th width="100" align="left">Pos</th>
+                <th width="150" align="left">Team</th>
+                <th width="200" align="left">players</th>
+                <th width="200" align="left">Rating</th>
+                <th width="300" align="left">Career Best Rating</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr >
+                <td >01 <span class="bi bi-circle-fill"></span></td>
+                <td>
+                   <img src="./images/aus.png" class="flag">
+                   <span>AUS</span>
+                </td>
+                <td>
+                    <div class="row-1">
+                        <div class="col-1">
+                            <div>
+                                <font size="4" color="gray">Travis</font> 
+                            </div>
+                            <div class="p-name">
+                                HEAD
+                            </div>
+                        </div>
+                        <div>
+                            <img src="./images/head.png" class="player">
+                        </div>
+
+                    </div>
+                </td>
+                <td>844</td>
+                <td align="right">844 v India at St Lucia 2024</td>
+            </tr>
+            <tr>
+                <td>02 <span class="bi bi-circle-fill"></span></td>
+                <td>
+                    <img src="./images/india.png" class="flag" alt="">
+                    <span>INDIA</span>
+                </td>
+                <td>
+                    <small>Suryakumar</small>
+                    <span class="p-name">Yadav</span>
+                </td>
+                <td>805</td>
+                <td align="right">910 v New Zealand at Ranchi 2023</td>
+            </tr>
+            <tr>
+                <td>03 <span class="bi bi-circle-fill"></span></td>
+                <td>
+                    <img src="./images/england.png" class="flag" alt="">
+                    <span>ENGLAND</span>
+                </td>
+                <td>
+                   <small>Phil</small>
+                    <span class="p-name">Salt</span>
+                </td>
+                <td>797</td>
+                <td align="right">833 v West Indies at St Lucia 2024</td>
+            </tr>
+            <tr>
+                <td>04 <span class="bi bi-circle-fill"></span></td>
+                <td>
+                    <img src="./images/india.png" class="flag" alt="">
+                    <span>INDIA</span>
+                </td>
+                <td>
+                    <small>Yashasvi</small>
+                        <span class="p-name">Jaiswal</span>
+                </td>
+                <td>757</td>
+                <td align="right">779 v Sri Lanka at Pallekele 2024</td>
+            </tr>
+            <tr>
+                <td>09 <span class="bi bi-chevron-up">3</span></td>
+                <td>
+                    <img src="./images/wed indies.png" class="flag" alt="">
+                    <span>West Indies</span>
+                </td>
+                <td>
+                    <small>Nicholas</small>
+                    <span class="p-name">Pooran</span>
+                </td>
+                <td>660</td>
+                <td align="right">667 v Bangladesh at Guyana 2022</td>
+            </tr>
+            <tr>
+                <td>10 <span class="bi bi-chevron-compact-down">1</span></td>
+                <td>
+                    <img src="./images/wed indies.png" class="flag" alt="">
+                    <span>West Indies</span>
+                </td>
+                <td>
+                    <small>Brandon</small>
+                    <span class="p-name">King</span>
+                </td>
+                <td>643</td>
+                <td align="right">704 v South Africa at Jamaica 2024</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">Last Updated - 27 August 2024</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+</body>
+</html>

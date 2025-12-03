@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style: none;
+            border: 1px solid gray;
+            height: 50px;
+            width: 200px;
+            overflow: auto;
+        }
+        div{
+            margin-bottom: 20px;
+        }
+        .user{  
+          border-right: none;
+          border-top: none;
+          border-left: none;
+          outline: none;
+        }
+        body{
+            background-color:rgba(250,0,0,0.8) ;
+        }
+    </style>
+</head>
+<body>
+    <form >
+        Name: <input type="date" name="date" min="2022-08-12" max="2022-08-24">
+        <button>Submite</button>
+        <br>
+        <br>
+        <br>
+        User Name: <input type="file" name="photo" multiple>
+        <button>Submite</button>
+        <br><br><br>
+        <input type="radio" name="gender" value="male"> <label for="gender">Male</label>
+        <input type="radio" name="gender" value="Female" checked> <label for="gender">Female</label>
+        <button>Submite</button>
+        <br><br><br>
+       <ul>
+       
+            <li><input type="checkbox" name="course" value="Full stack UI">
+                <label for="course">Full stack UI</label></li></li>
+            <li><input type="checkbox" name="course" value="Full stack Java">
+                <label for="course">Full stack Java</label></li>
+           <li> <input type="checkbox" name="course" value="Full stack Python">
+            <label for="course">Full stack Python</label></li>
+            <li><input type="checkbox" name="course" value="Data Science">
+                <label for="course">Data Science</label></li>
+            <li><input type="checkbox" name="course" value="Full stack .NET">
+                <label for="course">Full stack .NET</label></li>
+        
+       </ul>
+        <button>Submite</button>
+        <br><br><br>
+        <div>
+            <label for="">Select course</label>
+            <div>
+                <select name="course" >
+                   <option value="">Select a course</option>
+                   <optgroup label="DataBase">
+                    <option value="MongoDB">MongoDB</option>
+                    <option value="DBSQL001" disabled>MySQL</option>
+                   </optgroup>
+                   <optgroup label="Languages">
+                    <option >#C</option>
+                    <option selected>C++</option>
+                
+                   </optgroup>
+                </select>
+            </div>
+        </div>
+        <button>Submite</button>
+        <br><br><br>
+        <fieldset>
+            <legend>your Comment</legend>
+            <textarea rows="4" cols="40"></textarea>
+            <br><br>
+            <h4>Terms of Service</h4>
+            <textarea rows="4" cols="50" disabled>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque tempore sit eius corporis placeat, dolorum minus labore fugiat nostrum? Ea aut voluptate ipsam natus dolorum ut in, cum cupiditate eum.</textarea>
+            <br>
+            <input type="checkbox"><label for="">I Accept</label>
+            <br><br>
+            <button>Post Comment</button>
+            
+        </fieldset>
+        <br><br><br>
+            <div>
+                <input type="text" placeholder="User Name" name="user">
+            </div>
+            <div>
+                <input type="password" placeholder="Password" name="user">
+            </div>
+            <button>Submite</button>
+    </form>
+</body>
+</html>

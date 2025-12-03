@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        class Database {
+            constructor(dbName) {
+                document.write(` Connected to ${dbName} Database<br>`);
+            }
+            Insert() {
+                document.write(`Record Inserted...`);
+            
+            }
+            Update() {
+                document.write(`Record Updated...`);
+            }
+            Delete() {
+                document.write(`recors Deleted Successfully...`)
+            }
+        }
+
+        function Action(btnName) {
+            switch(btnName) {
+                case "Insert":
+                let obj1 =new Database(document.querySelector("select").value);
+                obj1.Insert();
+                break;
+
+                case "Update":
+                let obj2 = new Database(document.querySelector("select").value);
+                obj2.Update();
+                break;
+
+                case "Delete":
+                let obj3 = new Database(document.querySelector("select").value);
+                obj3.Delete();
+                break;
+            }
+        }
+    </script>
+</head>
+<body>
+    <select name="" id="">
+        <option value="">Select Database</option>
+        <option value="">MongoDB</option>
+        <option value="">MySQL</option>
+        <option value="">SQL Server</option>
+    </select>
+    <button onclick="Action('Insert')">Insert</button>
+    <button onclick="Action('Update')">Update</button>
+    <button onclick="Action('Delete')">Delete</button>
+</body>
+</html>

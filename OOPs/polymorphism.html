@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        class Employee {
+            FirstName;
+            LastName;
+            Designation;
+            Print() {
+                document.write(`${this.FirstName} ${this.LastName}-${this.Designation}<br>`);
+            }
+        }
+
+        class Developer extends Employee {
+            FirstName="Rajesh";
+            LastName="Jumbdhe";
+            Designation="Developer";
+            Role="Developer Role - Build, Debug , Testing";
+            Print() {
+                super.Print();
+                document.write(`${this.Role}`);
+            }
+        }
+        class Admin extends Employee {
+            FirstName= "Prathamesh";
+            LastName= "Thekam";
+            Designation = "Admin";
+            Role = "Admin Role - Authorization";
+            Print() {
+                super.Print();
+                document.write(`${this.Role}`);
+            }
+        }
+
+        class Manager extends Employee {
+            FirstName= "Amit";
+            LastName= "Jibhkate";
+            Designation = "Manager";
+            Role = "Manager Role - Approval";
+            Print() {
+                super.Print();
+                document.write(`${this.Role}`);
+            }
+        }
+
+        let employees = new Array(new Developer() , new Admin() , new Manager());
+
+        var Designation = prompt("Enter Designation");
+        for(var employee of employees) {
+            if(employee.Designation===Designation) {
+                employee.Print();
+            }
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

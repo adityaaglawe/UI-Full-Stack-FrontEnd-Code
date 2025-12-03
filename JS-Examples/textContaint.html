@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> textContent / innerText</title>
+    <script>
+        function DeleteClick() {
+            flag = confirm((22+17)+ "Record will be Deleted Sucessfully \n Are you sure");
+            if (flag==true) {
+                document.write("<h1 style='color: green;'>Deleted Sucessfully..</h1> <a href='textContaint.html'>Back</a>");
+            } else {
+                document.getElementById("msg").textContent="try again..";
+                document.querySelector("p").innerText="<h1>Deleted Cancled..</h1>"
+            }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="DeleteClick()">Deleted</button>
+    <p></p>
+    <div id="msg" style="position: absolute; right: 50px; top: 50px;"></div>
+</body>
+</html>

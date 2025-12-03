@@ -1,0 +1,22 @@
+<script>
+    class Product {
+        Rating={
+            Vendor:{
+                Mum:{
+                    Rate:4.5
+                }
+            },
+            Customer:{
+                Mum:{
+                    Rate:4.9
+                }
+            }
+        }
+        get MumCustomerRating() {
+            return this.Rating.Customer.Mum.Rate;
+        }
+    }
+    let obj = new Product();
+    obj.MumCustomerRating = prompt("Enter New Customer Rating for Mum");
+    document.write(`Mum Customer Rating: ${obj.MumCustomerRating}`);
+</script>

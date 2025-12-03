@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frame</title>
+    <style>
+        body{
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+        }
+        iframe{
+            border: none;
+        }
+        ul{
+            list-style: none;
+            margin-left: -40px;
+        }
+        li{
+            background-color: black;
+            color: green;
+            padding: 5px;
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 20px;
+            width: 140px;
+        }
+        a{
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <h3>Template</h3>
+            <li><a href="AmozonCards.html" target="preview">Amozon</a></li>
+            <li><a href="nareshITCard.html" target="preview">NareshIT</a></li>
+            <li><a href="Intra-Document.html" target="preview">Shopping</a></li>
+            <h3>Books</h3>
+            <li><a href="./docs/comp-eng-7-sem-soft-computing-winter-2016 - Copy.pdf" target="preview">Soft Computing</a></li>
+            <li><a href="./docs/ETC AKS.pdf" target="preview">ETC</a></li>
+            <li><a href="./docs/JP assignment 2.pdf" target="preview">Java Program</a></li>
+            <h3>Video</h3>
+            <li><a href="https://www.youtube.com/embed/gDZ6czwuQ18" target="preview">Data Science</a></li>
+        </ul>
+    </nav>
+    <section>
+        <iframe name="preview" width="100%" height="500">
+
+        </iframe>
+    </section>
+    
+</body>
+</html>

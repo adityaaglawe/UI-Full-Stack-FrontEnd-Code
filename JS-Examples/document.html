@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document.Write() Output Techniques</title>
+    <script>
+        function DeleteClick() {
+            flag = confirm((2+7)+"Record will be deleted sucessfully..\n Are you sure");
+            if (flag==true) {
+                document.write("<h1 style='color: green;'>Deleted Sucessfully..</h1> <a href='document.html'>Back</a>");
+            } else {
+                alert("Cancled")
+            }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="DeleteClick()">Delete</button>
+    
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Keyframes And Animations</title>
+    <style>
+        @keyframes slide {
+            from {
+                transform: translate(120%);
+            }
+            25% {
+                transform: translateX(0%);
+            }
+            50% {
+                transform: translateX(0%);
+            }
+            to {
+                transform: translateX(-120%);
+            }
+        }
+        img {
+            animation-name: slide;
+            animation-duration: 5s;
+            
+            animation-iteration-count: infinite;
+        }
+        h1 {
+            animation-name: slide;
+            animation-duration: 10s;
+            animation-duration: alernate;
+            animation-iteration-count: infinite;
+        }
+    </style>
+</head>
+<body>
+    <img src="../public/images/slide-2.jpg" width="100%" alt="">
+    <h1>CSS Animations</h1>
+</body>
+</html>

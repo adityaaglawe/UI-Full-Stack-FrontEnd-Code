@@ -1,0 +1,12 @@
+<script>
+    for(var item of navigator.plugins) {
+        document.write(item.name +"<br>");
+    }
+
+    if (navigator.plugins['PDF Viewer']) {
+        document.write("You can watch PDF files");
+    } else {
+        document.write("Please install PDF plugin");
+        location.href = "http://www.adobe.com/downloads";
+    }
+</script>

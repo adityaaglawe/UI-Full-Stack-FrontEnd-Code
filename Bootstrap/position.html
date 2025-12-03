@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <style>
+        #offer{
+            position: absolute;
+            top: -10;
+            right: -10;
+
+        }
+        button{
+            position: relative;
+        }
+        .men{
+            width: 300px;
+            height: 400px;
+            background-image: url(../public/images/artist3.jpeg);
+            background-size: cover;
+            padding: 20px;
+
+        }
+        .add{
+            width: 50px;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+    </style>
+</head>
+<body class="container-fluid">
+    <h3>Shopping</h3>
+    <button class="btn btn-warning bi bi-cart mt-2 ">
+        
+        <div class="badge bg-danger rounded rounded-circle" id="offer">
+            3
+        </div>
+    </button>
+    <br><br>
+    <h3>Shopping</h3>
+    <button class="btn btn-warning bi bi-cart mt-2 position-relative">
+        Your Cart
+        <div class="badge bg-danger rounded rounded-circle position-absolute" >
+            3
+        </div>
+    </button>
+    <br><br><br>
+    <div class="men position-relative p-4">
+        <div class="bg-danger text-center rounded rounded-circle fs-6 p-2 add text-white">Save 20%</div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>outerHTML</title>
+    <script>
+        function DeleteClick() {
+            flag = confirm((1+4)+"record will be deleted suceefully\n are you sure");
+            if (flag==true) {
+                document.write("<h2style='color: green;'> Deleted Sucessfully</h2> <a href='outerHTML.html'>Back</a>");
+            }
+            else {
+                document.getElementById("msg").textContent="try again..";
+                document.querySelector("p").outerHTML="<h1>Wellcome</h1>";
+            }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="DeleteClick()">Delete</button>
+    <p></p>
+    <div id="msg" style="position: absolute; right: 50px; top: 50px;"></div>
+</body>
+</html>
